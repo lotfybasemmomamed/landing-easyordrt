@@ -18,7 +18,7 @@ body {
 }
 
 .hero-section {
-  background-image: url("img/shirt-banner.jpg");
+  background-image: url("./shirt-banner.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
